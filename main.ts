@@ -1,7 +1,7 @@
 import{mkdirSync,readdirSync,readFileSync,writeFileSync}from'node:fs';
 const I=process.env.MAKEFUN_INPUT_DIR??'/input',O=process.env.MAKEFUN_OUTPUT_DIR??'/output';
 const TOK=/\s*(?:(\d+(?:\.\d+)?)|("(?:[^"]|"")*")|(\$?[A-Z]\$?\d+(?::\$?[A-Z]\$?\d+)?)(?![\w.(])|([A-Za-z_][\w.]*)|(<>|<=|>=|[-+*/^&=<>%(),]))/y;
-const fl=Math.floor,e=v=>v&&typeof v=='object',N=v=>typeof v=='number',S=v=>typeof v=='string',B=v=>typeof v=='boolean';
+const fl=Math.floor,e=v=>v&&v.e!==undefined,N=v=>typeof v=='number',S=v=>typeof v=='string',B=v=>typeof v=='boolean';
 const VD={e:'#DIV/0!'},VV={e:'#VALUE!'},VR={e:'#REF!'},VN={e:'#NAME?'},VA={e:'#N/A'},VU={e:'#NUM!'},VC={e:'#CIRC!'};
 let m;
 const NT=/^\s*([+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?)\s*(%?)\s*$/;
